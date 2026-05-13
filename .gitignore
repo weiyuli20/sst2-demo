@@ -1,2 +1,11 @@
 data
 models
+wandb
+
+# results: 仅跟踪 .csv；其余 checkpoint 等大文件不入库
+results/**
+!results/**/
+!results/**/*.csv
+!results/*.csv
+
+=1.1.0
